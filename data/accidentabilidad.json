@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T19:55:45.753Z",
+  "actualizado": "2026-12-15T20:00:59.008Z",
   "registros": [
     {
       "id": "24fe4098-85cf-4ddb-8913-390505d42990",
@@ -48,6 +48,18 @@
       "creado": "2026-12-15T19:45:07.659Z",
       "actualizado": "2026-12-15T19:45:07.659Z",
       "archivo": "pdfs/f66ccdeb-5af8-45a8-b0de-9081f9a6ad85.pdf"
+    },
+    {
+      "id": "07ea8485-614e-4d1f-bf9d-00cd8ecb8903",
+      "tipo": "Aprendizaje",
+      "fecha": "2025-10-10",
+      "lugar": "Mantenedor debe aislar y bloquear (C36)",
+      "paso": "LA 03/2026 LECCIONES APRENDIDAS - Durante trabajos de intervención por falla hidráulica de CAEX 36\n(cargado), se identifica a personal de mantenimiento Centinela\nrealizando intervención del equipo sin bloqueo, sin analizar el riesgo\nde caída de rocas, sin controles, sin radio de comunicaciones, sin\nropa reflectante y ARTP incompleta (sin fecha ni firma de\nsupervisor).",
+      "reforzar": "- Capacitación: Todos debemos conocer y aplicar correctamente las herramientas preventivas, como el ART y ART Planificado.\n- Control operacional: Verificar en terreno las tareas críticas del día, asegurando el cumplimiento de los controles y considerando los accidentes ocurridos anteriormente.\n- Liderazgo y participación: Cumplir los controles de seguridad en todas las tareas, sean rutinarias o no, y tener la confianza de levantar la mano y aplicar el «Yo digo NO» cuando las condiciones no sean seguras.",
+      "activo": true,
+      "creado": "2026-12-15T20:00:54.448Z",
+      "actualizado": "2026-12-15T20:00:54.448Z",
+      "archivo": "pdfs/07ea8485-614e-4d1f-bf9d-00cd8ecb8903.pdf"
     }
   ]
 }
