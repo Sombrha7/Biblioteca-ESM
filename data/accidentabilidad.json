@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T19:41:32.866Z",
+  "actualizado": "2026-12-15T19:45:11.652Z",
   "registros": [
     {
       "id": "24fe4098-85cf-4ddb-8913-390505d42990",
@@ -36,6 +36,18 @@
       "creado": "2026-12-15T19:28:13.774Z",
       "actualizado": "2026-12-15T19:41:27.985Z",
       "archivo": "pdfs/359d5815-73cd-4523-b398-3d6f60e01e8d.pdf"
+    },
+    {
+      "id": "f66ccdeb-5af8-45a8-b0de-9081f9a6ad85",
+      "tipo": "Aprendizaje",
+      "fecha": "2025-12-11",
+      "lugar": "Gerencia Proyecto DRR",
+      "paso": "LA 01/2026 LECCIONES APRENDIDAS: Herida cortante en palma de mano derecha:   En trabajos de limpieza mecanizada de superficie exterior de\nTK1 realizado sobre plataforma móvil, trabajador realiza\ncambio de disco de lija sin desconectar el esmeril y sin usar\nguantes de seguridad. Durante la manipulación de la\nherramienta, el trabajador activó de forma involuntaria la\nherramienta e interactuó con el disco de corte, provocándose\nuna lesión en la palma de su mano derecha.",
+      "reforzar": "- Capacitación: Antes de utilizar una herramienta o equipo, debemos estar capacitados y conocer su uso seguro.\n- Control operacional: Verificar en terreno que las herramientas y equipos se utilicen correctamente, respetando los procedimientos de trabajo.\n- Liderazgo y participación: Los supervisores deben orientar, reforzar y verificar constantemente las buenas prácticas de seguridad.\n- Conductas esperadas: Todos debemos cumplir las instrucciones de seguridad, trabajar con precaución y evitar conductas que puedan provocar accidentes.",
+      "activo": true,
+      "creado": "2026-12-15T19:45:07.659Z",
+      "actualizado": "2026-12-15T19:45:07.659Z",
+      "archivo": "pdfs/f66ccdeb-5af8-45a8-b0de-9081f9a6ad85.pdf"
     }
   ]
 }
