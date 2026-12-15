@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-20T13:00:37.878Z",
+  "actualizado": "2026-12-15T19:32:21.652Z",
   "documentos": [
     {
       "id": "c21f4f33-cf61-4317-948d-82d86a743097",
@@ -143,6 +143,17 @@
       "activo": true,
       "creado": "2026-11-20T13:00:37.330Z",
       "actualizado": "2026-11-20T13:00:37.330Z"
+    },
+    {
+      "id": "9db3a0f9-2e3f-419c-8a0f-e09a90a855a8",
+      "titulo": "Procedimientos de Escoltas",
+      "version": "9",
+      "categoria": "Seguridad",
+      "descripcion": "",
+      "archivo": "pdfs/9db3a0f9-2e3f-419c-8a0f-e09a90a855a8.pdf",
+      "activo": true,
+      "creado": "2026-12-15T19:32:21.085Z",
+      "actualizado": "2026-12-15T19:32:21.085Z"
     }
   ]
 }
