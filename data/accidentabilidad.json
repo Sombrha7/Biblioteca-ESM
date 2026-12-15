@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T20:00:59.008Z",
+  "actualizado": "2026-12-15T20:23:33.344Z",
   "registros": [
     {
       "id": "24fe4098-85cf-4ddb-8913-390505d42990",
@@ -60,6 +60,18 @@
       "creado": "2026-12-15T20:00:54.448Z",
       "actualizado": "2026-12-15T20:00:54.448Z",
       "archivo": "pdfs/07ea8485-614e-4d1f-bf9d-00cd8ecb8903.pdf"
+    },
+    {
+      "id": "9ee3556c-3a5b-48ab-97d2-5a3e39e13aed",
+      "tipo": "Aprendizaje",
+      "fecha": "2026-02-13",
+      "lugar": "Deslizamiento Material con atrapamiento de Pala 07 (Minera Los Pelambres)",
+      "paso": "LA 04/2026 LECCIONES APRENDIDAS: En actividad de carguío de material mediante Pala 7, se\nproduce deslizamiento de material desde la caja del banco,\nsector previamente alarmado, donde material cae\ndesplazándose hacia oruga izquierda de equipo y balde,\nquedando el material en ángulo de reposo.\nEvento sin lesión a las personas.",
+      "reforzar": "- Liderazgo y participación: Identificar las tareas con riesgo de caída de rocas o falla de talud, planificar los trabajos y establecer las medidas de seguridad necesarias.\n- Control operacional: Conocer y cumplir los procedimientos de trabajo seguro, verificando en terreno que los controles se apliquen correctamente.\n- Gestión del cambio: Estar capacitados para reconocer los riesgos de caída de rocas o falla de talud y saber cómo comunicar y actuar ante una emergencia.",
+      "activo": true,
+      "creado": "2026-12-15T20:23:28.961Z",
+      "actualizado": "2026-12-15T20:23:28.961Z",
+      "archivo": "pdfs/9ee3556c-3a5b-48ab-97d2-5a3e39e13aed.pdf"
     }
   ]
 }
