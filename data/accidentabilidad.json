@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T19:45:11.652Z",
+  "actualizado": "2026-12-15T19:55:45.753Z",
   "registros": [
     {
       "id": "24fe4098-85cf-4ddb-8913-390505d42990",
@@ -16,13 +16,13 @@
     {
       "id": "91299ece-07ad-48c0-8e4e-045316f1d4a2",
       "tipo": "Aprendizaje",
-      "fecha": "2026-08-16",
-      "lugar": "SI Perforación y tronadura",
-      "paso": "LECCIONES APRENDIDADS - Accidente con Tiempo Perdido - Aprisionamiento de dedo pulgar en el cambio de un tricono",
-      "reforzar": "Toda herramienta crítica, debe contar con un plan de inspección y mantención, el cual, deber estar al día.\n\nTodas las herramientas críticas deben contar un criterio de establecido para definir si está apta para su uso, debe ser enviada al área de mantenimiento o descartar de la operación.\n\nSe debe revisar si el uso de estas herramientas críticas se encuentran contendidos en las matrices de riesgos, identificando claramente los controles para evitar un accidente.\n\nSe deben evaluar las tareas con exposición de las extremidades y revisar si existe la forma de realizar la tarea sin exponer las manos a la línea de fuego directamente.\n\nSe debe fortalecer el uso del Yo Digo No en la operación,",
+      "fecha": "2026-01-01",
+      "lugar": "Atrición dedo pulgar mano derecha",
+      "paso": "LA 02/2026 LECCIONES APRENDIDAS - Trabajador durante maniobra de posicionamiento manual de atril de\nizaje, elemento se desplaza generando atrición de dedo pulgar entre\nestructura y tubería.",
+      "reforzar": "- Capacitación: Todo trabajador debe estar capacitado y conocer los procedimientos para utilizar herramientas y equipos de forma segura.\n- Control operacional: Verificar en terreno el uso correcto de herramientas y equipos críticos, asegurando el cumplimiento de los procedimientos.\n- Liderazgo y participación: La supervisión debe reforzar las conductas seguras y promover el uso del «Yo digo NO» ante situaciones de riesgo.\n- Gestión del cambio: Ante cualquier cambio en la tarea, se deben evaluar los riesgos y aplicar los controles necesarios antes de continuar.",
       "activo": true,
       "creado": "2026-11-20T12:51:22.274Z",
-      "actualizado": "2026-11-20T12:51:22.274Z",
+      "actualizado": "2026-12-15T19:55:41.244Z",
       "archivo": "pdfs/91299ece-07ad-48c0-8e4e-045316f1d4a2.pdf"
     },
     {
